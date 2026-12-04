@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:25:13+00:00",
+ "updated": "2026-12-04T14:28:27+00:00",
  "messages": [
   {
    "category": "Basic",
@@ -54,6 +54,24 @@
    "text": "Nada más quería saber si ya tiene envuelto mi regalo de Navidad.",
    "language": "Spanish",
    "audio": "audio/a7686fba259a8a629d9bf2dd4ac51dd6135c8595.mp3"
+  },
+  {
+   "category": "Information",
+   "title": "Snow in Mexico",
+   "level": "",
+   "en": "Did you see that parts of Mexico have more snow than we do?",
+   "text": "¿Vio que en algunas partes de México hay más nieve que aquí?",
+   "language": "Spanish",
+   "audio": "audio/48f2eb9098f55647cd1c194e8f61e1762d3a00cd.mp3"
+  },
+  {
+   "category": "Information",
+   "title": "Nayarit problems",
+   "level": "",
+   "en": "Did you see the cartel was burning cars on the street near Tepic?",
+   "text": "¿Vio que el cártel estuvo quemando carros en la calle cerca de Tepic?",
+   "language": "Spanish",
+   "audio": "audio/54c4231685efc9202e5a8080c1c5b441f67d9356.mp3"
   }
  ]
 }
